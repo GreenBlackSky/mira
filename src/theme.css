@@ -1,0 +1,11 @@
+/* Mira's own colour (bass app). The rest of the palette comes from the
+   engine (@greenblacksky/honmoon/styles.css); this only sets the accent — pink — for
+   light and dark. Loaded after the engine's stylesheet, so these win. */
+:root {
+  --accent-l: #b5165a;
+  --accent-ink-l: #ffffff;
+  --accent-soft-l: #f8d9e6;
+  --accent-d: #ff5fa2;
+  --accent-ink-d: #1a0612;
+  --accent-soft-d: #3d1630;
+}
