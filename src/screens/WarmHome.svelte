@@ -1,6 +1,15 @@
 <!-- Warm up: generated exercises with the metronome, the internal-clock test, and the families. -->
 <script lang="ts">
-  import { FAMS, IC, famOff, go, honmoon, queueSave, setSetting, toggledIn } from '@greenblacksky/honmoon';
+  import {
+    FAMS,
+    IC,
+    famOff,
+    go,
+    honmoon,
+    queueSave,
+    setSetting,
+    toggledIn,
+  } from '@greenblacksky/honmoon';
   import { startWarmup } from '../warmup.svelte';
 
   const LENGTHS = [2, 3, 4, 5];
